@@ -1,0 +1,77 @@
+.home .profile-image img {
+    width: 140px;
+    height: 140px;
+
+    border: 2px solid #E4E4E7;
+    border-radius: 50%;
+
+    object-fit: cover;
+    object-position: center 30%;
+
+    box-sizing: border-box;
+}
+
+/* Name */
+.home h2 {
+    font-family: "Geist", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    color: #18181B;
+    margin: 24px 0 8px;
+}
+
+/* Role */
+.role {
+    font-family: "Geist Mono", sans-serif;
+    font-size: 1rem;
+    /* font-weight: 500; */
+    color: #71717A;
+    letter-spacing: 0.2px;
+    margin: 20px 0 20px;
+}
+
+/* Introduction */
+ .intro {
+    font-family: "Geist", sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: #52525B;
+    margin: 0 auto;
+}
+
+.social-links {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #71717A;
+    transition: all 0.2s ease;
+}
+
+.social-links img,
+.social-links svg {
+    width: 23px;
+    height: 23px;
+}
+
+.social-links a:hover {
+    color: #18181B;
+    transform: translateY(-3px);
+}
+
+.social-links img {
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+}
+
+.social-links a:hover img {
+    opacity: 1;
+}

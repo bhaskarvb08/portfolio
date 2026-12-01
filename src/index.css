@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "Alphacorsa Personal Use";
+  src: url("./assets/fonts/Alphacorsa_Personal_Use_Italic.ttf")
+    format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Alphacorsa Personal Use Italic";
+  src: url("./assets/fonts/Alphacorsa_Personal_Use_Italic.ttf")
+    format("truetype");
+  font-weight: 900;
+  font-style: normal;
+}
+
+body {
+  /* border: 1px solid blue; */
+  margin: 0;
+  padding: 0 330px;
+  box-sizing: border-box;
+}

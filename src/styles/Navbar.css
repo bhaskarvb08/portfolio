@@ -1,0 +1,23 @@
+header {
+    display: flex;   
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    margin-bottom: 20px;
+    font-family: "Geist Mono", sans-serif;
+}
+
+.unstyled-link,
+.unstyled-link:link,
+.unstyled-link:visited,
+.unstyled-link:hover,
+.unstyled-link:active {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+header > nav {
+    display: flex;
+    gap: 20px;
+}
