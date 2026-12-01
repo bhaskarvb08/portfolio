@@ -6,9 +6,9 @@ import { Mail } from "lucide-react";
 export default function Home() {
   return (
     <>
-      <div className="home">
-        <Navbar />
+      <Navbar />
 
+      <div className="home">
         <div className="profile-image">
           <img src={Bhaskar} alt="Bhaskar" width="200px" />
         </div>

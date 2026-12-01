@@ -1,3 +1,11 @@
+.home {
+    /* background-color: red; */
+    height: calc(100vh - 150px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 .home .profile-image img {
     width: 140px;
     height: 140px;
