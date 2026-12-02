@@ -2,7 +2,8 @@ import { useState, useEffect } from "react";
 import Loader from "./components/Loader";
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
-// import About from "./pages/About";
+import Skills from "./pages/Skills";
+import Navbar from "./components/Navbar";
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -10,22 +11,26 @@ function App() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoading(false);
-    }, 5000);
+    }, 2000);
 
     return () => clearTimeout(timer);
   }, []);
 
-  if (loading) {
-    return <Loader />;
-  }
-
   return (
-    <div className="pages">
-      <Routes>
-        <Route path="/" element={<Home />} />
-        {/* <Route path="/about" element={<About />} /> */}
-      </Routes>
-    </div>
+    <>
+      {loading ? (
+        <Loader />
+      ) : (
+        <div className="pages">
+          <Navbar />
+
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/skills" element={<Skills />} />
+          </Routes>
+        </div>
+      )}
+    </>
   );
 }
 

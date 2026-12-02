@@ -1,4 +1,3 @@
-import Navbar from "../components/Navbar";
 import Bhaskar from "../assets/images/bhaskar.png";
 import "../styles/Home.css";
 import { Mail } from "lucide-react";
@@ -6,8 +5,6 @@ import { Mail } from "lucide-react";
 export default function Home() {
   return (
     <>
-      <Navbar />
-
       <div className="home">
         <div className="profile-image">
           <img src={Bhaskar} alt="Bhaskar" width="200px" />
